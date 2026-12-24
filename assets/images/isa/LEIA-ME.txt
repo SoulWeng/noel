@@ -1,0 +1,5 @@
+Adicione aqui, se desejar, as fotografias escolhidas:
+- ballet.jpg
+- climbing.jpg
+- kindness.jpg
+Sem essas fotos, as ilustrações CSS aparecem automaticamente.
